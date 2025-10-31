@@ -1,0 +1,53 @@
+/* body {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  } */
+  
+  .background-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: url('../../images/AhanaInnovation.png') center / cover no-repeat;
+  }
+  
+  .white-card {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 80%; /* Adjust this value based on your design */
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for better visibility */
+  }
+
+  .white-card img {
+    width: 35%;
+    height: 25%;
+    margin-left: 30%;
+    margin-top: 5%;
+  }
+
+  .greetings p{
+    font-size: 550%;
+    color: #846cfc;
+    margin-left: 27%;
+  }
+
+  .message h5{
+    margin-left: 35%;
+  }
+
+  .message h6{
+    margin-left: 29%;
+  }
+
+  .socialmedia img{
+    width: 20%;
+    height: 20%;
+    margin-left: 37%;
+    margin-top: 0%;
+  }
+  

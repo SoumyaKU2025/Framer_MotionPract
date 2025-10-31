@@ -1,0 +1,96 @@
+
+.bg-img{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  }
+  .dbButton{
+    color: white;
+    border-radius: 20px;
+  }
+  
+  .logo{
+    width: 130px;
+    padding-right: 20px;
+  }
+  
+  .dashboard-title{
+    color: white;
+   display: flex;
+   justify-content: center;
+   padding-top: 50px;
+   font-size: 60px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   color:aqua;
+  }
+  
+  .dashboard-card{
+    background-color:white;
+    display: flex;
+    justify-content:center;
+    width: 555px;
+    height: 180px;
+    border-radius: 10px;
+    
+  }
+  .systemlist{
+    width: 185px;
+    display: flex;
+    justify-content: center;
+    border-right-color: black;
+    border-left-color: black;
+    border-top-color: black;
+    
+  }
+  .span-ap{
+    display: flex;
+    justify-content: center;
+    color: blue;
+    font-size: 60px;
+  }
+  .span-rf{
+    display: flex;
+    justify-content: center;
+    color: blueviolet;
+    font-size: 60px;
+  }
+  .span-foh{
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+    color:skyblue;
+  }
+  .span-aptext{
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    color: blue;
+  }
+  .span-rftext{
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    color: blueviolet;
+  }
+  .span-fohtext{
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    color: skyblue;
+  }
+  .link{
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    color: black;
+  }
+  .navbar{
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-top: 20px;
+  }

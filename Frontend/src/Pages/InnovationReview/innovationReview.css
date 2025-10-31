@@ -1,0 +1,101 @@
+/* body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+} */
+
+.background-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url("../../images/AhanaInnovation.png") center / cover no-repeat;
+}
+
+.background-container img {
+  width: 100px;
+  height: 60px;
+  padding: 10px;
+}
+
+.white-card {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  /* left: 0; */
+  width: 90%; /* Adjusted for responsiveness */
+  /* height: 100%; */
+  max-width: 1024px; /* Added max-width for larger screens */
+  margin: auto;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.white-card h3 {
+  text-align: center;
+  color: rgb(38, 38, 38);
+  text-shadow: 2px 2px 5px rgb(213, 207, 207);
+  margin-top: 10px;
+}
+
+.inside-card {
+  background-color: #f4f4f4;
+  border-radius: 20px;
+  border: 2px solid black;
+  box-shadow: 0 2px 5px rgba(103, 101, 101, 0.3);
+  width: 90%; /* Adjusted for responsiveness */
+  max-width: 680px; /* Added max-width for larger screens */
+  margin: 2% auto; /* Adjusted for responsiveness */
+  padding: 20px; /* Added padding for better spacing */
+}
+
+.e-details {
+  margin-top: 15px;
+}
+
+.inside-card h6 {
+  margin-left: 10px;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.inside-card hr {
+  border: none;
+  border-top: 3px solid rgb(2, 2, 2);
+  width: 100%;
+  margin-top: 10px;
+}
+
+.f-footer {
+  margin-top: 20px;
+}
+
+.f-footer .d-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.f-footer div {
+  flex: 1;
+  text-align: center;
+}
+
+.white-card Button {
+  width: 100%; /* Adjusted for responsiveness */
+  max-width: 200px; /* Added max-width for larger screens */
+  border-radius: 20px;
+  border: 2px solid black;
+  margin: 10px 0;
+}
+.innovation-review-list-col {
+  height: 538px;
+}
+
+.footer-button{
+  width: 50%;
+  margin-left: 25%;
+  border-radius: 5%;
+}

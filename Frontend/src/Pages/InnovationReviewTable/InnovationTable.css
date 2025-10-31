@@ -1,0 +1,51 @@
+/* body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+} */
+
+.background-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: url('../../images/AhanaInnovation.png') center / cover no-repeat;
+}
+
+.background-container img {
+  width: 100px;
+  height: 60px;
+  padding: 10px;
+}
+
+.white-card {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  /* left: 0; */
+  width: 90%;
+  max-width: 1024px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin: auto;
+}
+
+.white-card h3 {
+  text-align: center;
+  color: rgb(38, 38, 38);
+  text-shadow: 2px 2px 5px rgb(213, 207, 207);
+  margin-top: 10px;
+}
+
+.review-button Button{
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.innovation-table {
+  max-height: 400px;
+  overflow: auto;
+}
